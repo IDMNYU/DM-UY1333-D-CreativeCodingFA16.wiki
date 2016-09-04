@@ -1,0 +1,1 @@
+_This is the spot for class notes: topics discussed, questions asked, videos watched._
