@@ -24,7 +24,7 @@ Thought the course, we will explore programming concepts in relation to concepts
 Students will  
 * develop **conceptual thinking skills** to generate ideas and content in order to solve problems or create opportunities.
 * develop **technical skills** to realize their ideas.
-* develop ""critical thinking skills** that will allow them to analyze and position their work within cultural, historic, aesthetic, economic, and technological contexts.
+* develop **critical thinking skills** that will allow them to analyze and position their work within cultural, historic, aesthetic, economic, and technological contexts.
 * gain knowledge of **professional practices and organizations** by developing their verbal, visual, and written communication for documentation and presentation, exhibition and promotion, networking, and career preparation.
 * develop **collaboration skills** to actively and effectively work in a team or group.
 
