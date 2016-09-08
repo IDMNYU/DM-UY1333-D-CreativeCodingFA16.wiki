@@ -9,6 +9,6 @@ Here you can download the [readings](https://github.com/IDMNYU/DM-UY1333-D-Creat
 Here you can find the [class notes](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Class-Notes).
 
 ### Assignments:  
-[Week 1 (9.6)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.6))  
-
+[Week 1 (9.6)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.6))    
+[Week 1 (9.8)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.8))  
 
