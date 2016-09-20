@@ -30,7 +30,7 @@ And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/re
 [Mahotsaha](https://github.com/MahotsahaDas/CC_Mahotsaha)     
 [Monjur](https://github.com/monjur-nishad/CC_Monjur)  
 [Nathan](https://github.com/SpiderRumor/CC_Nathan)   
+[Nicolai](https://github.com/ncardinale/CC_NicolaiC)   
 [Stephanie](https://github.com/ordinarygraphix/CC_Stephanie)  
 [Tejah](https://github.com/twilson20/CC_Tejah)  
-
 
