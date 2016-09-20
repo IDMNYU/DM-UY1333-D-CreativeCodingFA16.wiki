@@ -14,4 +14,23 @@ And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/re
 [Week 1 (9.6)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.6))    
 [Week 1 (9.8)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.8))  
 [Week 2 (9.13)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-2-(9.13))   
-[Week 3 (9.20)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-3-(9.20)) 
+[Week 3 (9.20)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-3-(9.20))   
+  
+### Class Repositories:    
+[Angela](https://github.com/angelatangela/CC_Angela)  
+[Arnav](https://github.com/arnavmehta718/CC_Arnav)  
+[Christy](https://github.com/christyychan/CC_Christy)  
+[Dana](https://github.com/DanaWho/CC_Dana)    
+[John](https://github.com/johnceballos/CC_John)  
+[JoonHee](https://github.com/joonheec/CC_JoonHee)   
+[Justin](https://github.com/jth362/CC_Justin)   
+[KC](https://github.com/koc253/CC_KC)    
+[Kyleel](https://github.com/KyleelRolle/cc_kyleel)    
+[Lauren](https://github.com/laurenmichelle/CC_Lauren)    
+[Mahotsaha](https://github.com/MahotsahaDas/CC_Mahotsaha)     
+[Monjur](https://github.com/monjur-nishad/CC_Monjur)  
+[Nathan](https://github.com/SpiderRumor/CC_Nathan)   
+[Stephanie](https://github.com/ordinarygraphix/CC_Stephanie)  
+[Tejah](https://github.com/twilson20/CC_Tejah)  
+
+
