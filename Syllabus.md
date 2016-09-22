@@ -126,8 +126,7 @@ TECHNIQUE
 **WEEK 3: 9/20 + 9/22**   
 TOPIC  
 * Creating Uncertainty
-* Interactive Models  
-(Hyperlink, phrasal templates, branching structures and CYOA-- what can we take from experiments in nonlinear literature?)  
+* The If
 * Iteration + Pattern
 * Discuss midterm project
 
@@ -138,6 +137,7 @@ TECHNIQUE
   
 **WEEK 4: 9/27 + 9/29**   
 TOPIC  
+* Interactive Models (Hyperlink, phrasal templates, branching structures and CYOA-- what can we take from experiments in nonlinear literature?)   
 * Moving Media   
   
 TECHNIQUE   
