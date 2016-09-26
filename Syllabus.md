@@ -128,7 +128,6 @@ TOPIC
 * Creating Uncertainty
 * The If
 * Iteration + Pattern
-* Discuss midterm project
 
 TECHNIQUE    
 * If statements, conditionals  
@@ -138,11 +137,14 @@ TECHNIQUE
 **WEEK 4: 9/27 + 9/29**   
 TOPIC  
 * Interactive Models (Hyperlink, phrasal templates, branching structures and CYOA-- what can we take from experiments in nonlinear literature?)   
-* Moving Media   
+* Moving Media    
+* Discuss midterm project 
   
 TECHNIQUE   
 * Loading images and fonts   
 * Work with motion: speed, direction, translation, easing  
+* Using multiple states   
+ 
 
   
 **WEEK 5: 10/4 + 10/6**   
