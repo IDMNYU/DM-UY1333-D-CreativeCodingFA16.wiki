@@ -14,7 +14,8 @@ And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/re
 [Week 1 (9.6)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.6))    
 [Week 1 (9.8)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-1-(9.8))  
 [Week 2 (9.13)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-2-(9.13))   
-[Week 3 (9.20)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-3-(9.20))   
+[Week 3 (9.20)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-3-(9.20))     
+[Week 4 (9.27)](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-4-(9.27)) 
   
 ### Class Repositories:    
 [Angela](https://github.com/angelatangela/CC_Angela)  
@@ -33,4 +34,3 @@ And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/re
 [Nicolai](https://github.com/ncardinale/CC_NicolaiC)   
 [Stephanie](https://github.com/ordinarygraphix/CC_Stephanie)  
 [Tejah](https://github.com/twilson20/CC_Tejah)  
-
