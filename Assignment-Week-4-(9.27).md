@@ -33,7 +33,7 @@ Recommendations:
 •	Start simple. Add more flair and choices as time allows for it.  
 
 **Work in progress due by the beginning of class on 10/4:**    
-Create a sketch in Processing demonstrating the basic interactive structure of your project, with multiple state changes. For example, if you are working with a CYOA model, I should see a sketch showing user input and branching conditionals— the basic user navigation of your project. Complete content is not needed at this stage-- you may substitute simple shapes, text, or simply print lines to the console. These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"       
+Create a sketch in Processing demonstrating the basic interactive structure and logic of your project, with multiple state changes. For example, if you are working with a CYOA model, I should see a sketch showing user input and branching conditionals— the basic user navigation of your project. Complete content is not needed at this stage-- you may substitute simple shapes, text, or simply print lines to the console. These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"       
 
 
 **Completed midterm projects are due on 10/11.**    
