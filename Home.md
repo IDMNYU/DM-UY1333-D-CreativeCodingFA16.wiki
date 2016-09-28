@@ -8,7 +8,9 @@ Here you can download the [readings](https://github.com/IDMNYU/DM-UY1333-D-Creat
   
 Here you can find the [class notes](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Class-Notes).  
 
-And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/resources).  
+And [resources](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/resources).    
+  
+These are [Things to See](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Things-to-See).     
 
 Caitlin is available for extra coding help  
 in person:  Fridays 1-4 PM, Room 845 (the fishbowl)  
