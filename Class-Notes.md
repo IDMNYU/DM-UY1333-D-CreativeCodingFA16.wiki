@@ -49,7 +49,52 @@ Coming Out Simulator, by Nicky Case: https://ncase.itch.io/coming-out-simulator-
 http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm   
 
 
+## (10/6)     
+  
+**GETTING INTERACTIVE BEYOND THE COMPUTER SCREEN:   
+ALTERNATIVE CONTROLLERS AND INTERFACES**  
+  
+Revisiting our definitions...    
+* Interactivity
+* Open Interactivity vs Closed Interactivity    
 
+Lorna (1979-1983) by Lynn Hershman Leeson    
+(Said to be first interactive video disk)  
+http://www.medienkunstnetz.de/works/lorna    
+https://www.youtube.com/watch?v=erSDdku0edI    
+  
+Artificial Changelings (1998) by Toni Dove   
+(Location zones as video triggers)     
+http://www.tonidove.com/ac1.html     
+
+Legible Cities (1988-1991) by Jeffrey Shaw  
+(Bike as video controller)      
+https://youtu.be/61l7Y4MS4aU   
+  
+Configuring the Cave (1996) by Jeffrey Shaw  
+(Mannequin as audiovisual controller)  
+http://www.jeffreyshawcompendium.com/portfolio/configuring-the-cave/  
+  
+Very Nervous System (1986-1990) by David Rokeby  
+(Body as sound controller-- tracking with camera input)    
+http://www.davidrokeby.com/vns.html     
+  
+Robotic Flower Garden (2006-2009) by Sena Clara Creston  
+(Body controlling kinetic output-- via proximity sensor)    
+https://youtu.be/El1G3lEpuxE   
+https://youtu.be/R6HAw2JXaGw   
+ 
+Frequency and Volume (2003) by Rafael Lozano Hemmer  
+(Body as radio controller- via camera)  
+http://www.lozano-hemmer.com/frequency_and_volume.php   
+  
+The Treachery of Sanctuary (2012) by Chris Milk  
+(Bodies controlling augmented bodies- via Kinect)  
+https://youtu.be/I5__9hq-yas   
+  
+Cockroach Controlled Robot (2006) by Garnet Hertz     
+(Cockroach controller)  
+https://youtu.be/kA87IctQ17U     
 
 
 
