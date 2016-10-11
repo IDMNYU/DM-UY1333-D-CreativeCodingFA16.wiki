@@ -1,6 +1,3 @@
-#**Assignment:  Week #6 (10.11)**
-  
-  
 ### **Read and Do:**
 
 _Read and do the exercises in the following chapters. Code along in Processing-- do not just read the book!_
