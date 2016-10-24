@@ -1,7 +1,9 @@
 #**Processing Resources**  
   
 Processing website: http://processing.org  
-Processing reference: https://processing.org/reference/    
+Processing reference: https://processing.org/reference/      
+
+  
 
 
 
@@ -12,5 +14,7 @@ http://www.lynda.com  (free access through Academics Tab at NYUHome: https://hom
 
 #**p5.js Resources**    
 p5.js website: https://p5js.org    
-p5.js reference: https://p5js.org/reference/
-
+p5.js reference: https://p5js.org/reference/  
+  
+#**Community Gallery**    
+Open Processing:  https://www.openprocessing.org
