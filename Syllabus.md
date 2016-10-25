@@ -168,7 +168,6 @@ TECHNIQUE
 TOPIC  
 * Arrays  
 * Iterative implementation process + strategies  
-* Discuss final projects  
   
 TECHNIQUE  
 * Arrays, object arrays  
@@ -177,12 +176,10 @@ TECHNIQUE
   
 **WEEK 8: 10/25 + 10/27**   
 TOPIC   
-* Images
 * Video
 * Sound  
 
 TECHNIQUE  
-* Working with image manipulation  
 * Working with cameras and video  
 * Working with mics and sound    
   
