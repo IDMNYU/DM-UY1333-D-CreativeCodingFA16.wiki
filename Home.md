@@ -32,8 +32,7 @@ and by email:   IDMCreativeCodeHelp@gmail.com  .
 ### Class Repositories:    
 [Angela](https://github.com/angelatangela/CC_Angela)  
 [Arnav](https://github.com/arnavmehta718/CC_Arnav)  
-[Christy](https://github.com/christyychan/CC_Christy)  
-[Dana](https://github.com/DanaWho/CC_Dana)    
+[Christy](https://github.com/christyychan/CC_Christy)    
 [John](https://github.com/johnceballos/CC_John)  
 [JoonHee](https://github.com/joonheec/CC_JoonHee)   
 [Justin](https://github.com/jth362/CC_Justin)   
@@ -44,7 +43,6 @@ and by email:   IDMCreativeCodeHelp@gmail.com  .
  [Mahotsaha](https://github.com/MahotsahaDas/CC_Mahotsaha)     
 [Monjur](https://github.com/monjur-nishad/CC_Monjur)  
 [Nathan](https://github.com/SpiderRumor/CC_Nathan)   
-[Nicolai](https://github.com/ncardinale/CC_NicolaiC)    
-[Ryan](https://github.com/ryansoawesome/CC_Ryan)   
+[Nicolai](https://github.com/ncardinale/CC_NicolaiC)      
 [Stephanie](https://github.com/ordinarygraphix/CC_Stephanie)  
 [Tejah](https://github.com/twilson20/CC_Tejah)  
