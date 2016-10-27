@@ -107,7 +107,18 @@ Voice Array (2011), by Hemmer (similar to previous project, gallery scale)
 http://www.lozano-hemmer.com/voice_array.php   
   
 Keep Calm and Tickle the Dog (2014), by Raven Kwok  
-https://www.openprocessing.org/sketch/167470 
+https://www.openprocessing.org/sketch/167470   
+  
+## (10/27)     
+  
+**SOUND**    
+An alternative to Processing's sound library is **MINIM**:  
+About:  http://code.compartmental.net/minim/javadoc/   
+Class Summary:  http://code.compartmental.net/minim/javadoc/  
+AudioPlayer Class:  http://code.compartmental.net/minim/javadoc/  
+(the isPlaying() and isLooping() methods are especially helpful)   
+
+
   
 
   
