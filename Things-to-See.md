@@ -32,7 +32,12 @@ Free
   
 
 
-### EVENTS  
+### EVENTS    
+
+[CityTech Gravesend Inn Haunted House](http://www.gravesendinn.com)  
+October 20-31, 2016 (see [schedule](http://www.gravesendinn.com/schedule.html)).  
+at [Vorhees Theatre](http://www.gravesendinn.com/location.html)  
+$5 student tickets
 
 [ArtCade Con](http://www.culturehub.org/events/2016/10/28/artcade-con)  
 October 28 and 29, 2016.  
