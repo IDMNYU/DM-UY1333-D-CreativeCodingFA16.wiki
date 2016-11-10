@@ -29,4 +29,4 @@ Note: refer to the methods listed under “Data” in the p5.js reference for us
 
 
 ### **Final Project Brainstorm**   
-Continue to brainstorm ideas for your final project. (Proposals are due 11/17.)
+Continue to brainstorm ideas for your final project. (Proposals are due 11/15.)
