@@ -30,7 +30,8 @@ and by email:   IDMCreativeCodeHelp@gmail.com  .
 [Week 8 (10.25) Assignment] (https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-8-(10.25))  
 [Week 9 (11.1) Assignment] (https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-9-(11.1))  
 [Week 9 (11.3) Assignment] (https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-9-(11.3))  
-[Week 10 (11.8) Assignment](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-10-(11.8))  
+[Week 10 (11.8) Assignment](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Assignment-Week-10-(11.8))    
+[Final Projects](https://github.com/IDMNYU/DM-UY1333-D-CreativeCodingFA16/wiki/Final-Projects)  
   
 ### Class Repositories:    
 [Angela](https://github.com/angelatangela/CC_Angela)  
