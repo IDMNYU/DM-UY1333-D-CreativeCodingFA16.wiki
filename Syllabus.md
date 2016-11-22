@@ -193,53 +193,46 @@ TECHNIQUE
 * Differences + similarities to classic Processing  
 * Working with DOM
   
-**WEEK 10: 11/8 (TBD) + 11/10**   
+**WEEK 10: 11/8 (remote) + 11/10**   
 TOPIC   
-* T- TBD, remote project meetings  
+* T- Remote project meetings  
 * Working with data 
 * Data visualization  
   
 TECHNIQUE    
-* APIs, JSON/XML  
+* Manipulating Strings  
+* Data input with TXT, TSV, CSV files and table objects  
 * Strategies in Processing Classic + p5.js 
   
 **WEEK 11: 11/15 + 11/17**   
 TOPIC   
-* Special topics TBD 
-* (Work on final projects) 
-* (Project iteration 1 due)
+* Working with data, continued 
+* Final project pitches 
   
 TECHNIQUE    
-* TBD 
+* Data strategies continued
   
 **WEEK 12: 11/22 + 11/24 (NO CLASS- THANKSGIVING)**   
 TOPIC   
-* Special topics TBD 
-* (Work on final projects) 
-* (Project iteration 2 due)
+* Project Demo #1 (Proof of Concept)
   
-TECHNIQUE    
-* TBD 
-  
-**WEEK 13: 11/29 (NO CLASS- LEGISLATIVE DAY) + 12/1**   
+**WEEK 13: 11/29 + 12/1**   
 TOPIC   
-* Special topics TBD 
-* (Work on final projects) 
-* (Project iteration 3 due)
+*  T: Working with Data, continued    
+*  Th: Project Demo #2
   
 TECHNIQUE    
-* TBD 
+* Working with XML, JSON, API 
   
 **WEEK 14: 12/6 + 12/8**   
 TOPIC   
-* Special topics TBD 
-* (Work on final projects) 
-* (Project iteration 4 due)
+* T: Getting p5.js Online
+* Th: Project Demo #3
   
 TECHNIQUE    
-* TBD  
+* Creating a website with p5.js 
   
-**WEEK 15: 12/13 + 12/15**   
+**WEEK 15: 12/13 (NO CLASS- LEGISLATIVE DAY) + 12/15**   
 TOPIC   
 * Class review / wrap up  
 * Final project previews 
