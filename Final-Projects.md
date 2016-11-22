@@ -41,15 +41,18 @@ Include the following:
 * Image documentation: screen shots, still images, sound, and/or video (depending on the type of project). Ideally, you will show documentation of others interacting with the project.    
 
 
-## Important dates:  
+## Important dates (Revised on 11/22):  
 * November 15- proposal due
 * November 17- revised proposal due, after feedback  
-* November 22- Project demo 1 (present proof of concept)
-* December 1- Project demo 2 
-* December 6- Project demo 3   
-* December 13- Any (optional) revisions due of past sketches 
-* December 15- Final Project Previews
-* December 20- Final Projects Exhibition    
+* November 22- Project demo 1 (present proof of concept)  
+* November 24- No class (Thanksgiving)  
+* November 29- Special Topic: Working with data, continued  
+* December 1- **Project demo 2** 
+* December 6- Special Topic: Getting p5.js online   
+* December 8- **Project demo 3**
+* December 13- No class (Legislative Day) / Any (optional) revisions due of past sketches 
+* December 15- **Final Project Previews**
+* December 20- **Final Projects Exhibition**  / Final Project doc due    
 
 Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
 
