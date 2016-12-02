@@ -7,7 +7,17 @@ Please email with additions!_
 [R. Luke DuBois: The Choice Is Yours](http://www.bitforms.com/exhibitions/dubois-2016)  
 October 26 – December 23, 2016  
 at [Bitforms Gallery](http://www.bitforms.com)   
-Free  
+Free    
+    
+[Current Test Patterns and Transfer Download](http://bedfordandbowery.com/2016/11/the-current-museum-is-a-new-space-expanding-the-definition-of-digital-art/)    
+November 4- December 15, 2016    
+at [The Current Museum of Art](http://www.current.mu)  
+FREE(?)   
+  
+[New York at its Core](http://thecreatorsproject.vice.com/blog/redesign-new-york-city-museum-experience)  
+Ongoing  
+at [Museum of the City of New York](http://mcny.org/nyatitscore)  
+$10 with student ID  
 
 [Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about)      
 September 16, 2016 – February 5, 2017  
