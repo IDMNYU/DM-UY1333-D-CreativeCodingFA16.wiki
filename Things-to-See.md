@@ -12,7 +12,7 @@ Free
 [Current Test Patterns and Transfer Download](http://bedfordandbowery.com/2016/11/the-current-museum-is-a-new-space-expanding-the-definition-of-digital-art/)    
 November 4- December 15, 2016    
 at [The Current Museum of Art](http://www.current.mu)  
-FREE(?)   
+Free(?)   
   
 [New York at its Core](http://thecreatorsproject.vice.com/blog/redesign-new-york-city-museum-experience)  
 Ongoing  
