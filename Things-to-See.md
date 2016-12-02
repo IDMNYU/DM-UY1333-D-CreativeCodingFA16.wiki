@@ -17,7 +17,13 @@ Free(?)
 [New York at its Core](http://thecreatorsproject.vice.com/blog/redesign-new-york-city-museum-experience)  
 Ongoing  
 at [Museum of the City of New York](http://mcny.org/nyatitscore)  
-$10 with student ID  
+$10 with student ID    
+  
+[Dreamlands](http://whitney.org/Exhibitions/Dreamlands)  
+October 28, 2016- February 5, 2017  
+at [Whitney Museum](http://whitney.org)  
+$17 Student admission  
+Fridays 7-10 PM Pay What You Wish
 
 [Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about)      
 September 16, 2016 – February 5, 2017  
