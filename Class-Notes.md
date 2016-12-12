@@ -133,6 +133,49 @@ About:  http://code.compartmental.net/minim/javadoc/
 Class Summary:  http://code.compartmental.net/minim/javadoc/  
 AudioPlayer Class:  http://code.compartmental.net/minim/javadoc/  
 (the isPlaying() and isLooping() methods are especially helpful)   
+  
+## (12/6)    
+  
+**GETTING P5.JS SKETCHES ONLINE**
+    
+**OPTION #1: Publish on a 3rd Party Platform**
+* OpenProcessing:  https://www.openprocessing.org 
+* Thimble:  https://thimble.mozilla.org/en-US    
+* Share the direct URL for the sketch, or embed elsewhere (see below)  
+  
+
+  
+**OPTION #2: Embed sketch**  
+* Embed the sketch as an iFrame (HTML document embedded inside another HTML document)
+* OpenProcessing.org provides easy iFrame embed code  
+* Most websites support iFrames, including WordPress and SquareSpace
+* More info: https://github.com/processing/p5.js/wiki/Embedding-p5.js   
+    
+
+**OPTION #3: Create a website from scratch**  
+* Be sure to include the .html file, your .js sketch, the p5.js libraries, and any data/assets you may need.
+* A quick and easy (and free) option is create a one-page project site using GitHub Pages (see below).  
+      
+
+**SETTING UP A WEBSITE WITH GITHUB PAGES**  
+* Go to:  https://pages.github.com   
+* Select “Project Site”  
+* Select “Start from scratch”    
+* Follow the instructions  
+* After you’ve created your new .html file and changed the repository settings as described, check to see that your new webpage is displaying in a browser.   
+* Clone your repository locally.  
+* Go to your local repository. Add the files from your p5.js project into the local repository folder. Replace the .html file with the .html file from your p5.js project.   
+* Commit and push the files up to GitHub.  
+* You should now see your project displayed on the webpage. If you are still seeing the old .html file, clear the cache on your browser.
+   
+ 
+**THINGS TO THINK ABOUT** 
+* Not all browsers fully support p5.js: https://github.com/processing/p5.js/wiki/Supported-browsers  
+* Assets will need to be optimized, with added attention to formats. Be sure to test formats across browsers. Check these examples for more info:
+* Sound: http://p5js.org/examples/sound-soundformats.html   
+* Video:  http://p5js.org/examples/dom-video.html  
+* If sketch runs slower than expected, look for ways to optimize the code: https://github.com/processing/p5.js/wiki/Optimizing-p5.js-Code-for-Performance
+ 
 
 
   
