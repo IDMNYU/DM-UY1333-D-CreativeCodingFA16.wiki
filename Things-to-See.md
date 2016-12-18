@@ -50,6 +50,11 @@ Free
 
 ### EVENTS    
 
+[ITP Show](http://itp.nyu.edu/shows/winter2016/show/)  
+December 18 and 19   
+at [NYU Tisch](https://tisch.nyu.edu/itp)  
+Free    
+
 [Eyebeam Holiday Hackshop](http://eyebeam.org/events/hackshop/)  
 December 10, 2016, 2-6 PM  
 at [Eyebeam](http://eyebeam.org)  
