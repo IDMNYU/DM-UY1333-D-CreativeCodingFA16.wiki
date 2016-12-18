@@ -48,5 +48,5 @@ and by email:   IDMCreativeCodeHelp@gmail.com  .
 [Monjur](https://github.com/monjur-nishad/CC_Monjur)  
 [Nathan](https://github.com/SpiderRumor/CC_Nathan)   
 [Nicolai](https://github.com/ncardinale/CC_NicolaiC)      
-[Stephanie](https://github.com/ordinarygraphix/CC_Stephanie)  
+[Stephanie](https://github.com/ordinarygraphix/CC_Stephanie_Two)  
 [Tejah](https://github.com/twilson20/CC_Tejah)  
